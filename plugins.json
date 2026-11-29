@@ -54,7 +54,7 @@
         "author": "alejivo",
         "compatible_version": ">=1.2.0",
         "description": "An MCP that connects autonomous agents, such as Cursor and Claude, to Kanboard. Each agent gets granular access to specific boards.",
-        "download": "https://github.com/alejivo/advanced-kanboard-mcp/releases/download/v1.2.4/AdvancedModelContextProtocol-1.2.4.zip",
+        "download": "https://github.com/alejivo/advanced-kanboard-mcp/releases/download/v1.2.5/AdvancedModelContextProtocol-1.2.5.zip",
         "has_hooks": true,
         "has_overrides": true,
         "has_schema": true,
@@ -65,7 +65,7 @@
         "readme": "https://github.com/alejivo/advanced-kanboard-mcp/blob/master/README.md",
         "remote_install": true,
         "title": "Advanced Model Context Protocol",
-        "version": "1.2.4"
+        "version": "1.2.5"
     },
     "AgileIndicators": {
         "author": "aljawaid",
