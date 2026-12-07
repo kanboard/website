@@ -2672,18 +2672,18 @@
         "author": "Manu Varkey",
         "compatible_version": ">=1.2.22",
         "description": "Receive individual or project notifications on [Telegram](https://telegram.org).",
-        "download": "https://github.com/manuvarkey/kanboard-plugin-telegram/releases/download/v1.6.0/Telegram.zip",
+        "download": "https://github.com/manuvarkey/kanboard-plugin-telegram/releases/download/v1.6.1/Telegram.zip",
         "has_hooks": true,
         "has_overrides": false,
         "has_schema": false,
         "homepage": "https://github.com/manuvarkey/kanboard-plugin-telegram",
         "is_type": "connector",
-        "last_updated": "2023-12-05",
+        "last_updated": "2026-12-07",
         "license": "MIT",
         "readme": "https://raw.githubusercontent.com/manuvarkey/kanboard-plugin-telegram/master/README.md",
         "remote_install": true,
         "title": "Telegram",
-        "version": "1.6.0"
+        "version": "1.6.1"
     },
     "TemplateManager": {
         "author": "aljawaid",
