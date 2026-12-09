@@ -1818,6 +1818,23 @@
         "title": "Nebula",
         "version": "1.3.6"
     },
+    "NegatedFilters": {
+        "author": "Laszlo Nagy",
+        "compatible_version": ">=1.2.20",
+        "description": "Negated search filters: not_column:, not_assignee:, not_category:, not_tag:, not_swimlane: and, with the Group_assign plugin, not_allassignees:. not_X:value finds exactly the tasks that X:value does not, e.g. assignee:me not_column:\"Done\". Repeated not_ filters are combined with AND (not_column:\"Done\" not_column:\"Testing\": in neither column). They work in the board and list filter, the search page and the API.",
+        "download": "https://github.com/nagylzs/NegatedFilters/releases/download/v1.0.0/NegatedFilters-1.0.0.zip",
+        "has_hooks": false,
+        "has_overrides": false,
+        "has_schema": false,
+        "homepage": "https://github.com/nagylzs/NegatedFilters",
+        "is_type": "plugin",
+        "last_updated": "2026-12-09",
+        "license": "MIT",
+        "readme": "https://github.com/nagylzs/NegatedFilters/blob/main/README.md",
+        "remote_install": true,
+        "title": "NegatedFilters",
+        "version": "1.0.0"
+    },
     "Notes": {
         "author": "Jonathan Ling",
         "compatible_version": ">=1.2.35",
