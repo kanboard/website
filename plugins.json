@@ -2141,6 +2141,23 @@
         "title": "Resizable codeblocks",
         "version": "1.1.0"
     },
+    "RefreshedKanboard": {
+        "author": "alejivo",
+        "compatible_version": ">=1.2.20",
+        "description": "Jira-style theme for Kanboard with a collapsible sidebar, left-edge card colors, and light/dark modes.",
+        "download": "https://github.com/alejivo/refreshed-kanboard/releases/download/v1.0.2/RefreshedKanboard-1.0.2.zip",
+        "has_hooks": true,
+        "has_overrides": false,
+        "has_schema": false,
+        "homepage": "https://github.com/alejivo/refreshed-kanboard",
+        "is_type": "theme",
+        "last_updated": "2026-12-10",
+        "license": "MIT",
+        "readme": "https://github.com/alejivo/refreshed-kanboard/blob/main/README.md",
+        "remote_install": true,
+        "title": "RefreshedKanboard",
+        "version": "1.0.2"
+    },
     "registration": {
         "author": "Frédéric Guillot",
         "compatible_version": ">=1.0.37",
