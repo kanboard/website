@@ -1890,18 +1890,18 @@
         "author": "Frédéric Guillot",
         "compatible_version": ">=1.0.37",
         "description": "Generic OAuth2 plugin.",
-        "download": "https://github.com/kanboard/plugin-oauth2/releases/download/v1.0.2/OAuth2-1.0.2.zip",
+        "download": "https://github.com/kanboard/plugin-oauth2/releases/download/v1.1.0/OAuth2-1.1.0.zip",
         "has_hooks": true,
         "has_overrides": false,
         "has_schema": true,
         "homepage": "https://github.com/kanboard/plugin-oauth2",
         "is_type": "connector",
-        "last_updated": "2020-06-12",
+        "last_updated": "2026-12-12",
         "license": "MIT",
         "readme": "https://raw.githubusercontent.com/kanboard/plugin-oauth2/master/README.md",
         "remote_install": true,
         "title": "OAuth2",
-        "version": "1.0.2"
+        "version": "1.1.0"
     },
     "offline": {
         "author": "Andrei Volgin, ipunkt Business Solutions",
