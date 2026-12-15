@@ -2022,6 +2022,23 @@
         "title": "Project activity modifier",
         "version": "1.0.0"
     },
+    "PaymosPayments": {
+        "author": "Paymos Labs",
+        "compatible_version": ">=1.2.20",
+        "description": "Accept custodial crypto payments (USDT, USDC, USD1, DAI, and gold-backed XAUT across 13 mainnet networks) on Kanboard tasks with Paymos checkout links and HMAC-SHA256 verified webhooks.",
+        "download": "https://github.com/Paymos-labs/kanboard-paymos/releases/download/v1.0.0/PaymosPayments-1.0.0.zip",
+        "has_hooks": true,
+        "has_overrides": false,
+        "has_schema": false,
+        "homepage": "https://paymos.io/docs/overview",
+        "is_type": "plugin",
+        "last_updated": "2026-12-15",
+        "license": "MIT",
+        "readme": "https://github.com/Paymos-labs/kanboard-paymos/blob/main/README.md",
+        "remote_install": true,
+        "title": "Paymos Crypto Payments",
+        "version": "1.0.0"
+    },
     "PersianBoard": {
         "author": "Hamid Kord",
         "compatible_version": ">=1.2.11",
