@@ -2362,6 +2362,23 @@
         "title": "Slack",
         "version": "1.0.7"
     },
+    "SMSTunnel": {
+        "author": "NARBOWEB SRL",
+        "compatible_version": ">=1.2.20",
+        "description": "Get Kanboard notifications as text messages (SMS), sent from your own Android phone through [SMSTunnel](https://smstunnel.io).",
+        "download": "https://github.com/narcisbodea/kanboard-plugin-smstunnel/releases/download/v1.0.0/SMSTunnel-1.0.0.zip",
+        "has_hooks": true,
+        "has_overrides": false,
+        "has_schema": false,
+        "homepage": "https://github.com/narcisbodea/kanboard-plugin-smstunnel",
+        "is_type": "connector",
+        "last_updated": "2026-12-22",
+        "license": "MIT",
+        "readme": "https://raw.githubusercontent.com/narcisbodea/kanboard-plugin-smstunnel/main/README.md",
+        "remote_install": true,
+        "title": "SMSTunnel",
+        "version": "1.0.0"
+    },
     "SortBoardByDates": {
         "author": "Manfred Hoffmann",
         "compatible_version": ">=1.2.11",
