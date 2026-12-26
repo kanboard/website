@@ -730,6 +730,23 @@
         "title": "DiscordNotifier",
         "version": "1.0.0"
     },
+    "DomainExpiry": {
+        "author": "ArabyHost",
+        "compatible_version": ">=1.2.40",
+        "description": "Sets the due date of a task to the day the domain name in its title expires, read from the domain's own registry, and moves it on when the domain is renewed. The task also shows the days left and the registrar. No account or key is needed.",
+        "download": "https://github.com/arabyhost/kanboard-domain-expiry/releases/download/v1.0.0/DomainExpiry-1.0.0.zip",
+        "has_hooks": true,
+        "has_overrides": false,
+        "has_schema": false,
+        "homepage": "https://arabyhost.com/en/guides/domain-expiry-monitoring/",
+        "is_type": "action",
+        "last_updated": "2026-12-25",
+        "license": "MIT",
+        "readme": "https://github.com/arabyhost/kanboard-domain-expiry/blob/main/README.md",
+        "remote_install": true,
+        "title": "DomainExpiry",
+        "version": "1.0.0"
+    },
     "Drawio": {
         "author": "Youssef BOUTALEB",
         "compatible_version": ">=1.2.20",
