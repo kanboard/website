@@ -1818,6 +1818,23 @@
         "title": "Action to move task to the top of the column.",
         "version": "1.1.0"
     },
+    "MovoaStoryboard": {
+        "author": "Movoa",
+        "compatible_version": ">=1.2.20",
+        "description": "Adds an audio-visual shot pacing checklist and one-click JSON storyboard exporter to Kanboard task views for video production workflows. Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now.",
+        "download": "https://gitlab.com/sweaterswo/kanboard-movoa-storyboard/-/raw/v1.0.0/dist/MovoaStoryboard-1.0.0.zip",
+        "has_hooks": true,
+        "has_overrides": false,
+        "has_schema": false,
+        "homepage": "https://movoa.ai/",
+        "is_type": "plugin",
+        "last_updated": "2026-12-27",
+        "license": "MIT",
+        "readme": "https://gitlab.com/sweaterswo/kanboard-movoa-storyboard/-/blob/main/README.md",
+        "remote_install": true,
+        "title": "Movoa",
+        "version": "1.0.0"
+    },
     "nebula": {
         "author": "Valentino Pesce",
         "compatible_version": ">=1.0.48",
