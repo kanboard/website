@@ -1121,6 +1121,23 @@
         "title": "GrabScroll",
         "version": "0.2.1"
     },
+    "GradesReviews": {
+        "author": "Grades.com",
+        "compatible_version": ">=1.2.20",
+        "description": "When a task is closed, send the client one Grades.com review request email. Off by default in every project.",
+        "download": "https://github.com/smart-sites/grades-kanboard/releases/download/v1.0.0/GradesReviews-1.0.0.zip",
+        "has_hooks": true,
+        "has_overrides": false,
+        "has_schema": false,
+        "homepage": "https://github.com/smart-sites/grades-kanboard",
+        "is_type": "connector",
+        "last_updated": "2026-12-28",
+        "license": "MIT",
+        "readme": "https://github.com/smart-sites/grades-kanboard/blob/main/README.md",
+        "remote_install": true,
+        "title": "Grades.com reviews",
+        "version": "1.0.0"
+    },
     "Greenwing": {
         "author": "Confexion",
         "compatible_version": ">=1.2.9",
