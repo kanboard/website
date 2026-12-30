@@ -220,23 +220,6 @@
         "title": "AutomaticActionUX",
         "version": "3.0.3"
     },
-    "autosubtasks": {
-        "author": "Craig Crosby",
-        "compatible_version": ">=1.0.48",
-        "description": "Automatic Action to create subtasks when a task is created or moves column.",
-        "download": "https://github.com/creecros/AutoSubtasks/releases/download/2.1.0/AutoSubtasks-2.1.0.zip",
-        "has_hooks": false,
-        "has_overrides": true,
-        "has_schema": false,
-        "homepage": "https://github.com/creecros/AutoSubtasks",
-        "is_type": "action",
-        "last_updated": "2019-02-13",
-        "license": "MIT",
-        "readme": "https://raw.githubusercontent.com/creecros/AutoSubtasks/master/README.md",
-        "remote_install": true,
-        "title": "Auto Subtask Creation",
-        "version": "2.1.0"
-    },
     "Automatio": {
         "author": "Automatio",
         "compatible_version": ">=1.2.40",
@@ -253,6 +236,23 @@
         "remote_install": true,
         "title": "Automatio",
         "version": "1.0.0"
+    },
+    "autosubtasks": {
+        "author": "Craig Crosby",
+        "compatible_version": ">=1.0.48",
+        "description": "Automatic Action to create subtasks when a task is created or moves column.",
+        "download": "https://github.com/creecros/AutoSubtasks/releases/download/2.1.0/AutoSubtasks-2.1.0.zip",
+        "has_hooks": false,
+        "has_overrides": true,
+        "has_schema": false,
+        "homepage": "https://github.com/creecros/AutoSubtasks",
+        "is_type": "action",
+        "last_updated": "2019-02-13",
+        "license": "MIT",
+        "readme": "https://raw.githubusercontent.com/creecros/AutoSubtasks/master/README.md",
+        "remote_install": true,
+        "title": "Auto Subtask Creation",
+        "version": "2.1.0"
     },
     "AzimuthSkin": {
         "author": "Matthieu Fereyre",
