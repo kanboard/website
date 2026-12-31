@@ -220,6 +220,23 @@
         "title": "AutomaticActionUX",
         "version": "3.0.3"
     },
+    "Automatio": {
+        "author": "Automatio",
+        "compatible_version": ">=1.2.40",
+        "description": "Give a task to the Automatio AI agent in plain words: it searches the web, reads pages and writes the answer as a comment on the task. Requires an Automatio account, free to start.",
+        "download": "https://github.com/automatio-co/kanboard-automatio/releases/download/v1.0.0/Automatio-1.0.0.zip",
+        "has_hooks": true,
+        "has_overrides": false,
+        "has_schema": false,
+        "homepage": "https://github.com/automatio-co/kanboard-automatio",
+        "is_type": "plugin",
+        "last_updated": "2026-12-30",
+        "license": "MIT",
+        "readme": "https://github.com/automatio-co/kanboard-automatio/blob/main/README.md",
+        "remote_install": true,
+        "title": "Automatio",
+        "version": "1.0.0"
+    },
     "autosubtasks": {
         "author": "Craig Crosby",
         "compatible_version": ">=1.0.48",
