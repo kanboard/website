@@ -288,6 +288,23 @@
         "title": "Bak2topbotm",
         "version": "0.0.3"
     },
+    "BeforeLaunch": {
+        "author": "LaunchYay",
+        "compatible_version": ">=1.2.30",
+        "description": "Checks the web pages linked in a task (noindex, missing title, description or sharing picture, links to localhost, filler text and more) and turns what you choose into sub-tasks.",
+        "download": "https://github.com/LaunchYay/kanboard-before-launch/releases/download/v1.0.0/BeforeLaunch-1.0.0.zip",
+        "has_hooks": true,
+        "has_overrides": false,
+        "has_schema": false,
+        "homepage": "https://launchyay.com",
+        "is_type": "plugin",
+        "last_updated": "2027-01-02",
+        "license": "MIT",
+        "readme": "https://github.com/LaunchYay/kanboard-before-launch/blob/main/README.md",
+        "remote_install": true,
+        "title": "Before Launch",
+        "version": "1.0.0"
+    },
     "bigboard": {
         "author": "BlueTeck, Thomas Stinner, Pierre Cadeot, PapeCoding, Chaosmeister, Jieiku",
         "compatible_version": ">=1.2.12",
